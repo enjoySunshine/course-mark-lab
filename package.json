@@ -1,0 +1,12 @@
+{
+  "name": "course-mark-lab",
+  "version": "7.5.1",
+  "description": "Course mark layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1"
+  }
+}
